@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 234959821b639f6409bb6c017518b23c, type: 3}
+  m_Name: TestDialogue
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
+  nodes:
+  - speakerName: Village Elder
+    dialogueText: Welcome, traveller! What brings you here?
+    nextNodeIndex: -1
+    choices:
+    - choiceText: ask about the village
+      nextNodeIndex: 1
+    - choiceText: Ask about the nearby forest
+      nextNodeIndex: 2
+    - choiceText: Say goodbye
+      nextNodeIndex: 3
+  - speakerName: Village Elder
+    dialogueText: Our village has stood here for generations. Many travellers have passed through, but few truly know its history.
+    nextNodeIndex: -1
+    choices: []
+  - speakerName: Village Elder
+    dialogueText: The nearby forest holds many secrets. Be careful, traveller, for not everything inside is friendly.
+    nextNodeIndex: -1
+    choices: []
+  - speakerName: Village Elder
+    dialogueText: Safe travels, traveller! May your journey be peaceful.
+    nextNodeIndex: -1
+    choices: []
