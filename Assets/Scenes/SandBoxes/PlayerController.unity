@@ -536,7 +536,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 34b32c04900fab24eb266c4859234b4c, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerController
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Player.PlayerController
   walkSpeed: 5
   sprintSpeed: 9
   jumpHeight: 2
@@ -654,7 +654,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b0eff6e5c5eeda345b6e353b65c3c9cb, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerInteraction
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Player.PlayerInteraction
   playerCamera: {fileID: 190278576}
   rayDistance: 10
   interactDistance: 3
@@ -1126,7 +1126,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 807fe2a1b252c644aa071ad4dcf08fd1, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Interactable
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Player.Interactable
   interactionName: Test Cube
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
