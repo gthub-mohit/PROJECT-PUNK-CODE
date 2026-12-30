@@ -2,46 +2,53 @@ using UnityEngine;
 using Game.Core;
 using TMPro;
 
-public class InteractionPromptUI : MonoBehaviour
+namespace Game.Interactions
 {
-    public TextMeshProUGUI promptText;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    public class InteractionPromptUI : MonoBehaviour
     {
-        if (promptText != null) promptText.gameObject.SetActive(false);
-    }
-    void OnEnable()
-    {
-        GameEvents.OnInteractionTargetChanged += ShowPrompt;
-        GameEvents.OnInteractableUsed += RefreshPrompt;
-    }
-    void OnDisable()
-    {
-        GameEvents.OnInteractionTargetChanged -= ShowPrompt;
-        GameEvents.OnInteractableUsed -= RefreshPrompt;
-    }
-    void ShowPrompt(IInteractable target)
-    {
-        if (promptText  == null) return;
-        if (target == null)
+        public TextMeshProUGUI promptText;
+
+        private void Start()
         {
-            promptText.gameObject.SetActive(false);
+            if (promptText != null) promptText.gameObject.SetActive(false);
         }
-        else
+
+        private void OnEnable()
         {
-            if (target.PromptText == "Locked")
+            GameEvents.OnInteractionTargetChanged += ShowPrompt;
+            GameEvents.OnInteractableUsed += RefreshPrompt;
+        }
+
+        private void OnDisable()
+        {
+            GameEvents.OnInteractionTargetChanged -= ShowPrompt;
+            GameEvents.OnInteractableUsed -= RefreshPrompt;
+        }
+
+        private void ShowPrompt(IInteractable target)
+        {
+            if (promptText == null) return;
+            if (target == null)
             {
-                promptText.text = target.PromptText;
+                promptText.gameObject.SetActive(false);
             }
             else
             {
-                promptText.text = "[E] " + target.PromptText;
+                if (target.PromptText == "Locked")
+                {
+                    promptText.text = target.PromptText;
+                }
+                else
+                {
+                    promptText.text = "[E] " + target.PromptText;
+                }
+                promptText.gameObject.SetActive(true);
             }
-            promptText.gameObject.SetActive(true);
         }
-    }
-    void RefreshPrompt(IInteractable target , GameObject player)
-    {
-        ShowPrompt(target);
+
+        private void RefreshPrompt(IInteractable target, GameObject player)
+        {
+            ShowPrompt(target);
+        }
     }
 }
