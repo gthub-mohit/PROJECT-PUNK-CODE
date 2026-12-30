@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 234959821b639f6409bb6c017518b23c, type: 3}
   m_Name: TestDialogue
-  m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Dialogue.DialogueSO
   nodes:
   - speakerName: Village Elder
     dialogueText: Welcome, traveller! What brings you here?
