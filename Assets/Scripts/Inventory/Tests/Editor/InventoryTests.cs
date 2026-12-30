@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using NUnit.Framework;
 using UnityEngine;
-using Game.Core;
+using Game.Inventory;
 
 public class InventoryTests
 {

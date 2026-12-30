@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 33f7fb9c3dc85594099748ce3d825147, type: 3}
   m_Name: Gold Coin
-  m_EditorClassIdentifier: Assembly-CSharp::Game.Core.ItemSO
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Inventory.ItemSO
   itemId: coin
   itemName: Gold Coin
   description: In-game currency collectible

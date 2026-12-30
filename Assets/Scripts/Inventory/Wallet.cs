@@ -1,7 +1,8 @@
 
 using UnityEngine;
+using Game.Core;
 
-namespace Game.Core
+namespace Game.Inventory
 {
     public class Wallet : MonoBehaviour, IWallet
     {

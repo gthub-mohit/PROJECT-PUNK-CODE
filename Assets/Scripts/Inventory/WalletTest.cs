@@ -1,7 +1,7 @@
 
 using UnityEngine;
 
-namespace Game.Core
+namespace Game.Inventory
 {
     public class WalletTest : MonoBehaviour
     {

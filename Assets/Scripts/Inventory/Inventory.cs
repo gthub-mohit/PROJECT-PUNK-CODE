@@ -2,8 +2,9 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
+using Game.Core;
 
-namespace Game.Core
+namespace Game.Inventory
 {
     [Serializable]
     public class InventoryStack

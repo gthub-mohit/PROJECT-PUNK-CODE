@@ -1,7 +1,7 @@
 
 using UnityEngine;
 
-namespace Game.Core
+namespace Game.Inventory
 {
     [CreateAssetMenu(fileName = "NewItem", menuName = "Game/Inventory/Item")]
     public class ItemSO : ScriptableObject

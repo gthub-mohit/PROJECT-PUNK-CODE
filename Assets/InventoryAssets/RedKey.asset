@@ -10,9 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 33f7fb9c3dc85594099748ce3d825147, type: 3}
-  m_Name: Health Potion
-  m_EditorClassIdentifier: Assembly-CSharp::Game.Core.ItemSO
-  itemId: health_potion
-  itemName: Health Potion
-  description: Restores player's health
-  maxStackSize: 10
+  m_Name: RedKey
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Inventory.ItemSO
+  itemId: key_red
+  itemName: Red Key
+  description: Opens red locked doors
+  maxStackSize: 1

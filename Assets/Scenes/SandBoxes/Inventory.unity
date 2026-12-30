@@ -584,7 +584,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 203f13ea11baa7c41a808e49bbb4cbc9, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Game.Core.Inventory
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Inventory.Inventory
   capacity: 20
   itemDefinitions:
   - {fileID: 11400000, guid: c6357db6647e2f14fac362a59470a884, type: 2}
@@ -604,7 +604,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 153194e612bb1564fb4995dcb92706e4, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Game.Core.Wallet
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Inventory.Wallet
   startingBalance: 100
 --- !u!1 &2095844931
 GameObject:
